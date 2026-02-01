@@ -1,0 +1,49 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Extracted data
+figures_*/
+extracted_figures*/
+*.png
+figures_metadata.json
+
+# Output files
+*.csv
+!questions.csv
+!Questions.csv
+
+# PDFs (except example)
+*.pdf
+!WHO_document.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
